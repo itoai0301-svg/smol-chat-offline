@@ -1,0 +1,13 @@
+SmolLM2-360M-Instruct and SmolVLM-256M-Instruct are distributed under the Apache License 2.0.
+Original model authors: Hugging Face.
+The bundled weights are quantized GGUF conversions. See Apache-2.0.txt for the license.
+
+Chat model and quantized source:
+https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct
+https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/tree/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec
+
+Vision model and quantized source:
+The vision language weights were quantized to Q5_1 with llama.cpp from the pinned F16 GGUF.
+The Q8 image encoder is the source conversion.
+https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct
+https://huggingface.co/ggml-org/SmolVLM-256M-Instruct-GGUF/tree/b9e4379657e1450d04d02eec8e345667265b0a00

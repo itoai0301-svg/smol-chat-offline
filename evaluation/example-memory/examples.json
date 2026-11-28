@@ -1,0 +1,43 @@
+{
+  "network": [
+    [
+      "No active network.",
+      "Is this phone connected to the internet?",
+      "No. The phone is offline."
+    ],
+    [
+      "Wi-Fi\nAndroid verified internet access.",
+      "Can I reach online services?",
+      "Yes. Android verified internet access over Wi-Fi."
+    ],
+    [
+      "Wi-Fi\nInternet access is unverified.",
+      "Do I definitely have internet access?",
+      "Wi-Fi is connected, but Android has not verified internet access."
+    ]
+  ],
+  "battery": [
+    [
+      "41% remaining\nCharging \u00b7 USB power",
+      "What percentage is my battery and is it charging?",
+      "The battery is at 41% and charging over USB."
+    ],
+    [
+      "66% remaining\nDischarging \u00b7 Unplugged",
+      "How much charge is left and is power connected?",
+      "The battery is at 66% and the phone is unplugged."
+    ]
+  ],
+  "storage": [
+    [
+      "3.2 GB free of 64 GB on internal storage.",
+      "Can I save a 1 GB backup?",
+      "Yes. There is 3.2 GB free, which is enough for a 1 GB backup."
+    ],
+    [
+      "180 MB free of 64 GB on internal storage.",
+      "Will a 400 MB map fit?",
+      "No. There is only 180 MB free, which is less than 400 MB."
+    ]
+  ]
+}
