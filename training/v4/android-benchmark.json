@@ -1,0 +1,30 @@
+{
+  "benchmark": {
+    "routing": {
+      "app_stock": {
+        "correct": 38,
+        "total": 94
+      },
+      "v4_merged": {
+        "correct": 65,
+        "total": 94
+      }
+    },
+    "answers": {
+      "app_stock": {
+        "correct": 67,
+        "total": 145
+      },
+      "v4_merged": {
+        "correct": 98,
+        "total": 145
+      }
+    }
+  },
+  "model_file": "smollm2-360m-v4-android.gguf",
+  "model_bytes": 270590400,
+  "model_sha256": "2eeef7aad2efb4f027bd140b580faadef51215cca01d966cc7082e749450b71a",
+  "baseline_bytes": 270590880,
+  "runtime": "llama.cpp b6440 on cloud CPU with simulated Android readings, not an on-device APK test",
+  "export_note": "Recreated from the saved v4 adapter and benchmark recipe after a runtime reset; original test file checksum was not captured. The benchmark scores are from the original compact run."
+}

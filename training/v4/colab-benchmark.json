@@ -1,0 +1,25 @@
+{
+  "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "seed": 42,
+  "training_rows": 3498,
+  "v3_challenge_rows": 624,
+  "frozen_v2_heuristic_scores": {
+    "v3": 111,
+    "v4": 112,
+    "total": 145
+  },
+  "routing_scores": {
+    "v3": 38,
+    "v4": 77,
+    "total": 94
+  },
+  "training_metrics": {
+    "train_runtime": 241.2063,
+    "train_samples_per_second": 14.502,
+    "train_steps_per_second": 0.908,
+    "total_flos": 1332508750387200.0,
+    "train_loss": 0.08718539400187801,
+    "epoch": 1.0
+  }
+}
